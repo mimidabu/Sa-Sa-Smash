@@ -25,7 +25,8 @@ store in Japan.
 | **Sticker** | Collection entry earned the first time a Variant is Vacuum-Packed. | Agreed |
 | **Sticker Book** | Screen showing collected and missing Stickers. | Agreed |
 | **Packed Count** | Running total of Sharks Vacuum-Packed, saved on device. | Agreed |
-| **Compression Stage** | Intermediate visual states between puffy and Vacuum-Packed. | Open: how many, fixed or varying? |
+| **Air** | Fraction of air left in the Bag, 1 (puffy) → 0 (Vacuum-Packed). Each Pump lowers it by 1 / the Variant's Pumps. Drives the Shark's shape. | Agreed |
+| **Compression Stage** | Not a discrete asset; optional Air thresholds that trigger effects (wrinkles, sounds) (ADR 0005). | Agreed |
 
 _Avoid:_ "smash", "flat" (as a state name).
 
@@ -44,7 +45,7 @@ Chances are per arriving Shark and sum to 100%. Tunable.
 
 ## Art direction
 
-Cute Japanese cartoon style (kawaii). Details open.
+Cute Japanese cartoon style (kawaii), flat-sticker look. Code-drawn SVG; Variants are parameter sets over one Shark shape (ADR 0005).
 
 ## Open questions
 
@@ -54,5 +55,5 @@ Cute Japanese cartoon style (kawaii). Details open.
 - ~~Pump input~~ → tap to pump (rejected: hold-to-suck, drag plunger)
 - ~~Goal / progression~~ → endless loop + Variant collection in v1 (ADR 0004)
 - ~~Variant roster~~ → 6 Variants, see Variant roster
-- Art production: how Shark and Bag art is made
+- ~~Art production~~ → code-drawn SVG (ADR 0005)
 - App name (does "Smash" still fit?)
