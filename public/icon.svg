@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#ffe4ec"/>
+  <rect x="44" y="120" width="424" height="290" rx="34" fill="#e6f2ff" fill-opacity="0.5" stroke="#fff" stroke-width="12"/>
+  <g transform="translate(262 268) scale(1.2 0.95)">
+    <path d="M -92,-6 C -112,-20 -136,-44 -156,-62 C -148,-32 -142,-14 -128,0 C -142,14 -150,34 -158,58 C -134,42 -112,22 -92,8 Z" fill="#5a7894" stroke="#2f3d50" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M -14,-56 C -4,-90 16,-108 34,-106 C 28,-88 32,-72 46,-56 Z" fill="#5a7894" stroke="#2f3d50" stroke-width="7" stroke-linejoin="round"/>
+    <clipPath id="b"><path d="M -100,0 C -88,-42 -20,-64 50,-60 C 110,-56 152,-30 156,2 C 152,32 112,54 52,56 C -18,60 -86,40 -100,0 Z"/></clipPath>
+    <path d="M -100,0 C -88,-42 -20,-64 50,-60 C 110,-56 152,-30 156,2 C 152,32 112,54 52,56 C -18,60 -86,40 -100,0 Z" fill="#6f8fae"/>
+    <path clip-path="url(#b)" d="M -130,28 C -40,18 60,8 170,4 L 170,100 L -130,100 Z" fill="#fbf8f2"/>
+    <path d="M -100,0 C -88,-42 -20,-64 50,-60 C 110,-56 152,-30 156,2 C 152,32 112,54 52,56 C -18,60 -86,40 -100,0 Z" fill="none" stroke="#2f3d50" stroke-width="7" stroke-linejoin="round"/>
+  </g>
+  <ellipse cx="406" cy="281" rx="14" ry="8" fill="#ff8fab" opacity="0.7"/>
+  <ellipse cx="392" cy="254" rx="10" ry="12" fill="#1d2430"/>
+  <circle cx="388" cy="249" r="4" fill="#fff"/>
+  <path d="M 70,190 L 120,150 M 82,215 L 100,200" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="320" cy="140" r="16" fill="#fff" stroke="#b8c7d8" stroke-width="4"/>
+</svg>

@@ -1,0 +1,191 @@
+:root {
+  --ink: #3a2f3f;
+  --pink: #ff8fab;
+  --pink-deep: #e06b8c;
+  --cream: #fff4e2;
+  font-family: ui-rounded, 'Hiragino Maru Gothic ProN', 'Arial Rounded MT Bold', 'Nunito', system-ui, sans-serif;
+  color: var(--ink);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: linear-gradient(#ffe4ec, #fff4e2 70%, #f6e7da 70%);
+  overscroll-behavior: none;
+}
+
+#stage {
+  position: relative;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: max(12px, env(safe-area-inset-top)) 16px 4px;
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: #fff;
+  -webkit-text-stroke: 6px var(--pink-deep);
+  paint-order: stroke fill;
+  text-shadow: 0 3px 0 rgba(224, 107, 140, 0.35);
+}
+
+.bar-right { display: flex; gap: 8px; align-items: center; }
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px 6px 10px;
+  background: #fff;
+  border: 3px solid var(--pink);
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 1.15rem;
+  min-width: 72px;
+  box-shadow: 0 3px 0 rgba(224, 107, 140, 0.35);
+}
+.pill-icon { width: 26px; height: 18px; }
+.pill.bump { animation: bump 0.45s cubic-bezier(0.3, 1.6, 0.5, 1); }
+@keyframes bump {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+
+.icon-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 3px solid var(--pink);
+  background: #fff;
+  color: var(--pink-deep);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  cursor: pointer;
+  box-shadow: 0 3px 0 rgba(224, 107, 140, 0.35);
+}
+.icon-btn svg { width: 24px; height: 24px; }
+.icon-btn .cross { display: none; }
+.icon-btn.muted .waves { display: none; }
+.icon-btn.muted .cross { display: inline; }
+.icon-btn:focus-visible { outline: 3px solid #6aa9d6; outline-offset: 2px; }
+
+#scene {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  display: block;
+  overflow: visible;
+}
+
+#hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: max(28px, env(safe-area-inset-bottom));
+  margin: 0;
+  text-align: center;
+  font-weight: 900;
+  font-size: 1.2rem;
+  color: var(--pink-deep);
+  animation: hint 1.2s ease-in-out infinite;
+  transition: opacity 0.4s;
+  pointer-events: none;
+}
+#hint span { display: block; font-size: 0.95rem; opacity: 0.8; }
+#hint.hidden { opacity: 0; animation: none; }
+@keyframes hint {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Onomatopoeia popping out of the valve on each Pump. */
+.ono {
+  font-family: inherit;
+  font-weight: 900;
+  font-size: 30px;
+  fill: #fff;
+  stroke: var(--pink-deep);
+  stroke-width: 6px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  text-anchor: middle;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ono 0.7s ease-out forwards;
+  pointer-events: none;
+}
+@keyframes ono {
+  0% { transform: translateY(0) rotate(var(--r)) scale(0.4); opacity: 0; }
+  20% { transform: translateY(-8px) rotate(var(--r)) scale(1.15); opacity: 1; }
+  100% { transform: translateY(-46px) rotate(var(--r)) scale(1); opacity: 0; }
+}
+
+.stamp {
+  font-family: inherit;
+  font-weight: 900;
+  font-size: 54px;
+  fill: #ffd76e;
+  stroke: var(--pink-deep);
+  stroke-width: 9px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  text-anchor: middle;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: stamp 1.2s cubic-bezier(0.3, 1.6, 0.5, 1) forwards;
+  pointer-events: none;
+}
+@keyframes stamp {
+  0% { transform: scale(0) rotate(-12deg); opacity: 0; }
+  25% { transform: scale(1.15) rotate(-6deg); opacity: 1; }
+  40% { transform: scale(1) rotate(-6deg); }
+  80% { opacity: 1; }
+  100% { transform: scale(1) translateY(-20px) rotate(-6deg); opacity: 0; }
+}
+
+.star {
+  pointer-events: none;
+  animation: star 0.8s ease-out forwards;
+}
+@keyframes star {
+  0% { transform: translate(var(--x), var(--y)) scale(0) rotate(0deg); opacity: 1; }
+  100% {
+    transform: translate(calc(var(--x) + var(--dx)), calc(var(--y) + var(--dy))) scale(1.4) rotate(90deg);
+    opacity: 0;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #hint { animation: none; }
+}
