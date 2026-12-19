@@ -21,13 +21,26 @@ store in Japan.
 | **Pump** | One tap anywhere on the play area; removes one chunk of air from the Bag. Pumps needed depends on the Variant (~5–8 for classic). Replaces "Smash" (ADR 0003). | Agreed |
 | **Vacuum-Packed** | Terminal state: all air out, Shark flat and crinkly in the Bag. Replaces "Flat". | Agreed |
 | **Product Line** | Conveyor that brings Sharks to the player one at a time. | Agreed |
-| **Variant** | A kind of Shark (e.g. classic, baby, big, pink, shiny). Has its own look, Pump count and rarity (ADR 0004). | Agreed; roster open |
+| **Variant** | A kind of Shark (e.g. classic, baby, big, pink, shiny). Has its own look, Pump count and rarity (ADR 0004). See Variant roster. | Agreed |
 | **Sticker** | Collection entry earned the first time a Variant is Vacuum-Packed. | Agreed |
 | **Sticker Book** | Screen showing collected and missing Stickers. | Agreed |
 | **Packed Count** | Running total of Sharks Vacuum-Packed, saved on device. | Agreed |
 | **Compression Stage** | Intermediate visual states between puffy and Vacuum-Packed. | Open: how many, fixed or varying? |
 
 _Avoid:_ "smash", "flat" (as a state name).
+
+## Variant roster (v1)
+
+Chances are per arriving Shark and sum to 100%. Tunable.
+
+| Variant | Look | Pumps | Chance |
+|---|---|---|---|
+| Classic | Standard blue-gray look-alike | 6 | 70% |
+| Baby | Tiny, big eyes | 3 | 12% |
+| Big | Huge, barely fits the Bag | 12 | 8% |
+| Sakura | Pink with petal pattern | 6 | 6% |
+| Sleepy | Eyes closed, nightcap, "zzz" while being packed | 6 | 3% |
+| Shiny | Gold sparkle, special pack effect | 6 | 1% |
 
 ## Art direction
 
@@ -40,5 +53,6 @@ Cute Japanese cartoon style (kawaii). Details open.
 - ~~Core action~~ → vacuum-packing (ADR 0003)
 - ~~Pump input~~ → tap to pump (rejected: hold-to-suck, drag plunger)
 - ~~Goal / progression~~ → endless loop + Variant collection in v1 (ADR 0004)
-- Variant roster and rarities for v1
+- ~~Variant roster~~ → 6 Variants, see Variant roster
+- Art production: how Shark and Bag art is made
 - App name (does "Smash" still fit?)
