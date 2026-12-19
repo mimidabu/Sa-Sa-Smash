@@ -59,4 +59,5 @@ Cute Japanese cartoon style (kawaii), flat-sticker look. Code-drawn SVG; Variant
 - ~~Variant roster~~ → 6 Variants, see Variant roster
 - ~~Art production~~ → code-drawn SVG (ADR 0005)
 - ~~App name~~ → "Sa Sa Pack" (rejected: Sa Sa Smash, Shuu Shuu Shark)
-- Sound and haptics
+- ~~Sound and haptics~~ → Web Audio synthesized SFX + vibration, mute toggle, no music (ADR 0006)
+- ~~Stack~~ → Vite + TypeScript + SVG, no framework (ADR 0007)
