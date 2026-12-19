@@ -18,9 +18,13 @@ store in Japan.
 |---|---|---|
 | **Shark** | One plush shark on the Product Line. Look-alike of the real plush, no brand names (ADR 0002). | Agreed |
 | **Bag** | Clear plastic bag the Shark sits in; air is drawn out of it. | Agreed |
-| **Pump** | One tap anywhere on the play area; removes one chunk of air from the Bag. ~5–8 Pumps per Shark. Replaces "Smash" (ADR 0003). | Agreed |
+| **Pump** | One tap anywhere on the play area; removes one chunk of air from the Bag. Pumps needed depends on the Variant (~5–8 for classic). Replaces "Smash" (ADR 0003). | Agreed |
 | **Vacuum-Packed** | Terminal state: all air out, Shark flat and crinkly in the Bag. Replaces "Flat". | Agreed |
 | **Product Line** | Conveyor that brings Sharks to the player one at a time. | Agreed |
+| **Variant** | A kind of Shark (e.g. classic, baby, big, pink, shiny). Has its own look, Pump count and rarity (ADR 0004). | Agreed; roster open |
+| **Sticker** | Collection entry earned the first time a Variant is Vacuum-Packed. | Agreed |
+| **Sticker Book** | Screen showing collected and missing Stickers. | Agreed |
+| **Packed Count** | Running total of Sharks Vacuum-Packed, saved on device. | Agreed |
 | **Compression Stage** | Intermediate visual states between puffy and Vacuum-Packed. | Open: how many, fixed or varying? |
 
 _Avoid:_ "smash", "flat" (as a state name).
@@ -35,5 +39,6 @@ Cute Japanese cartoon style (kawaii). Details open.
 - ~~Naming / IP~~ → look-alike plush, no brand names anywhere (ADR 0002)
 - ~~Core action~~ → vacuum-packing (ADR 0003)
 - ~~Pump input~~ → tap to pump (rejected: hold-to-suck, drag plunger)
-- Goal / progression: endless toy vs. scored game
+- ~~Goal / progression~~ → endless loop + Variant collection in v1 (ADR 0004)
+- Variant roster and rarities for v1
 - App name (does "Smash" still fit?)
