@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffe4ec" />
+    <meta name="description" content="Pump the air out and vacuum-pack plush sharks, one after another." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Sa Sa Pack" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Sa Sa Pack</title>
+  </head>
+  <body>
+    <main id="stage">
+      <header class="bar">
+        <h1>Sa Sa Pack</h1>
+        <div class="bar-right">
+          <div id="count" class="pill" aria-live="polite">
+            <svg viewBox="0 0 24 16" aria-hidden="true" class="pill-icon">
+              <path d="M2 8c1-3 6-5 11-5s8 2 9 5c-1 3-5 5-9 5S3 11 2 8z" fill="#6f8fae" stroke="#2f3d50" stroke-width="1.4"/>
+              <path d="M4 10c4-1 10-2 17-2-1 3-5 5-9 5-4 0-7-1-8-3z" fill="#fbf8f2"/>
+              <circle cx="17" cy="7" r="1.2" fill="#1d2430"/>
+            </svg>
+            <span id="count-value">0</span>
+            <span class="sr-only">sharks packed</span>
+          </div>
+          <button id="mute" class="icon-btn" type="button" aria-pressed="false" aria-label="Mute sound">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/>
+              <path class="waves" d="M16 9c1.5 1.5 1.5 4.5 0 6M18.5 6.5c3 3 3 8 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path class="cross" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <svg id="scene" viewBox="0 0 400 560" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A plush shark in a clear bag on a conveyor belt, with a pump hose on the bag's valve">
+        <g id="backdrop"></g>
+        <g id="belt"></g>
+        <g id="package"></g>
+        <g id="hose"></g>
+        <g id="fx"></g>
+      </svg>
+
+      <p id="hint">Tap to pump! <span lang="ja">タップでシュッ！</span></p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
