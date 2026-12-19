@@ -1,4 +1,6 @@
-# Sa Sa Smash — Domain Glossary
+# Sa Sa Pack — Domain Glossary
+
+App name: **Sa Sa Pack**. The repository keeps its original name, Sa-Sa-Smash.
 
 Living glossary. Terms are added and sharpened as design decisions are made.
 Decisions with trade-offs live in `docs/adr/`.
@@ -56,4 +58,5 @@ Cute Japanese cartoon style (kawaii), flat-sticker look. Code-drawn SVG; Variant
 - ~~Goal / progression~~ → endless loop + Variant collection in v1 (ADR 0004)
 - ~~Variant roster~~ → 6 Variants, see Variant roster
 - ~~Art production~~ → code-drawn SVG (ADR 0005)
-- App name (does "Smash" still fit?)
+- ~~App name~~ → "Sa Sa Pack" (rejected: Sa Sa Smash, Shuu Shuu Shark)
+- Sound and haptics
